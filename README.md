@@ -10,6 +10,14 @@
 
 A two-page CV for PhD researchers moving into jobs outside academia. Professional experience comes first, then education with thesis details, additional work, languages and IT skills. Bold capital section titles with a rule, bold roles with dates at the right edge and clean bullets.
 
+## Who this is for
+
+Students and graduates of LSE PhD to Non-Academic Roles (LSE) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+LSE PhD to Non-Academic Roles resume template, LSE PhD to Non-Academic Roles resume, LSE PhD to Non-Academic Roles CV, LSE resume template, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
